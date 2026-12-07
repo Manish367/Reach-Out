@@ -1,0 +1,49 @@
+startup,domain,status,mx_hosts
+Zepto,zeptonow.com,mx_found,smtp.google.com
+topmate.io,topmate.io,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com | ubbpfc6l3djni5y6hkfht5itxppfgr2sjvalknxsirtsh5dsci3a.mx-verification.google.com
+Matiks,,domain unknown,
+Emergent,,domain unknown,
+Weekday,weekday.works,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com | juobsyksyd6rycgkzjt5cftefenbzkmf5lk4hkkvukhqn43fbhcq.mx-verification.google.com
+Sarvam AI,sarvam.ai,mx_found,smtp.google.com
+Snabbit,,domain unknown,
+Pronto,,domain unknown,
+Blinkit,blinkit.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Jupiter,jupiter.money,mx_found,jupitermoney.in.tmes-in.trendmicro.com
+Rocket,rocket.new,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Rapido,rapido.bike,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com | inbound-smtp.eu-west-1.amazonaws.com
+Polygon,polygon.technology,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Krutrim,olakrutrim.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com | ms40626950.msv1.invalid
+Razorpay,razorpay.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Groww,groww.in,mx_found,mailstream-bom.mxrecord.mx | mailstream-central.mxrecord.mx | mailstream-east.mxrecord.io | mailstream-eu1.mxrecord.io | mailstream-west.mxrecord.io | smtp.google.com
+PhonePe,phonepe.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Juspay,juspay.io,mx_found,smtp.google.com
+Cashfree Payments,cashfree.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com | smtp.google.com
+Qure.ai,qure.ai,mx_found,qure-ai.mail.protection.outlook.com
+Wysa,wysa.io,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+Licious,licious.in,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+Spinny,spinny.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+Acko,acko.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com | ms49548554.msv1.invalid
+Pixxel,pixxel.space,mx_found,smtp.google.com
+Porter,porter.in,mx_found,mxa-00a5d002.gslb.pphosted.com | mxb-00a5d002.gslb.pphosted.com
+Euler Motors,eulermotors.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Ultraviolette,ultraviolette.com,mx_found,ultraviolette-com.mail.protection.outlook.com
+Dream Sports,dreamsports.group,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Cashify,cashify.in,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com | manak-waste-management-private-ltd-mx1.firstcloudsecurity.net | manak-waste-management-private-ltd-mx2.firstcloudsecurity.net
+NoBroker,nobroker.in,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Pocket FM,pocketfm.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Jar,myjar.app,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Simpl,getsimpl.com,mx_found,mx1-hosting.jellyfish.systems | mx2-hosting.jellyfish.systems | mx3-hosting.jellyfish.systems
+Capillary Technologies,capillarytech.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+Tracxn,tracxn.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+InMobi,inmobi.com,mx_found,inmobi-com.mail.protection.outlook.com
+Vedantu,vedantu.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+FirstClub,firstclub.site,no_mx_or_error,NoAnswer
+Zerodha,zerodha.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+CRED,cred.club,mx_found,smtp.google.com
+Meesho,meesho.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+Swiggy,swiggy.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com | inbound-smtp.us-east-1.amazonaws.com
+Postman,postman.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+BrowserStack,browserstack.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com | smtp.google.com
+Hasura,hasura.io,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com
+Chargebee,chargebee.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | alt3.aspmx.l.google.com | alt4.aspmx.l.google.com | aspmx.l.google.com
+Unacademy,unacademy.com,mx_found,alt1.aspmx.l.google.com | alt2.aspmx.l.google.com | aspmx.l.google.com | aspmx2.googlemail.com | aspmx3.googlemail.com

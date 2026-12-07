@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Reachout — warm cold emails to Indian startups</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.2/mammoth.browser.min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">reach<i>out</i></div>
+      <nav id="nav"></nav>
+      <span class="mu" style="margin-left: auto; font-size: 12px"
+        >Test-send only · nothing goes to founders</span
+      ><button class="btn g" onclick="tg()">◐</button
+      ><button class="btn g" onclick="out()">Sign out</button>
+    </header>
+    <main id="m"></main>
+    <footer id="app-footer" class="app-footer" style="display: none">
+      Created by <strong>&nbsp;MONISH KUMAR DAS</strong>
+    </footer>
+    <!-- Keep classic scripts in dependency order; UI event handlers use shared globals. -->
+    <script src="js/data.js"></script>
+    <script src="js/core.js"></script>
+    <script src="js/landing.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/meetings.js"></script>
+    <script src="js/drafts.js"></script>
+    <script src="js/pipeline.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
